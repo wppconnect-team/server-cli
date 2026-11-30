@@ -1,3 +1,5 @@
+## [1.3.84](https://github.com/wppconnect-team/server-cli/compare/v1.3.83...v1.3.84) (2026-11-30)
+
 ## [1.3.83](https://github.com/wppconnect-team/server-cli/compare/v1.3.82...v1.3.83) (2026-11-29)
 
 ## [1.3.82](https://github.com/wppconnect-team/server-cli/compare/v1.3.81...v1.3.82) (2026-11-28)
