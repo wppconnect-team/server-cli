@@ -95,7 +95,6 @@
     "@wppconnect/server/**/ws": "8.22.2",
     "**/package-json/got": "11.8.6",
     "**/sharp": "0.35.6",
-    "**/@img/sharp-win32-x64": "0.35.6",
     "@wppconnect-team/wppconnect/**/ws": "8.22.2",
     "@types/minimatch/**/minimatch": "11.0.9",
     "**/archiver-utils/**/minimatch": "11.0.9",
