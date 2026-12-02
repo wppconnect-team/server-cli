@@ -47,7 +47,7 @@ function assertPatternBudget(modulePath) {
 test('rimraf ESM executable loads brace expansion and removes its target', () => {
   const owner = createRequire(require.resolve('rimraf'));
   const globOwner = createRequire(owner.resolve('glob'));
-  assert.equal(globOwner('minimatch/package.json').version, '11.0.5');
+  assert.equal(globOwner('minimatch/package.json').version, '11.0.10');
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'wppcli-rimraf-'));
   try {
     const target = path.join(directory, 'output');
@@ -66,7 +66,7 @@ test('rimraf ESM executable loads brace expansion and removes its target', () =>
 test('archiver glob expands braces and exclusions through its own minimatch', () => {
   const owner = createRequire(require.resolve('archiver-utils'));
   const globOwner = createRequire(owner.resolve('glob'));
-  assert.equal(globOwner('minimatch/package.json').version, '11.0.5');
+  assert.equal(globOwner('minimatch/package.json').version, '11.0.10');
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'wppcli-glob-'));
   try {
     for (const name of ['first.txt', 'second.txt', 'ignored.txt']) {
