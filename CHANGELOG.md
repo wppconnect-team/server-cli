@@ -1,3 +1,11 @@
+## [1.3.86](https://github.com/wppconnect-team/server-cli/compare/v1.3.85...v1.3.86) (2026-12-03)
+
+### Bug Fixes
+
+- **deps:** align Sharp with the Windows native package ([007dc32](https://github.com/wppconnect-team/server-cli/commit/007dc32a8bf3425506ea7b088e581031d89baa32))
+- **deps:** update cross-spawn to 7.1.2 ([1b9d61c](https://github.com/wppconnect-team/server-cli/commit/1b9d61c41fc70285cf2beda52aa20a089a4fdeb0))
+- **deps:** update minimatch while preserving legacy glob compatibility ([bfb7704](https://github.com/wppconnect-team/server-cli/commit/bfb770443496512d7445f1368c46b8ee8a670eed))
+
 ## [1.3.85](https://github.com/wppconnect-team/server-cli/compare/v1.3.84...v1.3.85) (2026-11-30)
 
 ## [1.3.84](https://github.com/wppconnect-team/server-cli/compare/v1.3.83...v1.3.84) (2026-11-30)
