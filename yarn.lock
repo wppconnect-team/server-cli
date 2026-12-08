@@ -1996,32 +1996,32 @@
     modern-tar "^0.8.6"
     yargs "^18.0.0"
 
-"@redis/bloom@5.12.4":
-  version "5.12.4"
-  resolved "https://registry.yarnpkg.com/@redis/bloom/-/bloom-5.12.4.tgz#07f50e18f969b81b1cb7180126fffd5adfb30da9"
-  integrity sha512-ASe3hQTNFjIr4aFMuUOY89iP9Qu/1aYgMAZreIZDzBu5WDfArF/1r3r8Dd2ZttAlWTFqYYxhfy6o+Mu+Tk40Yw==
+"@redis/bloom@5.12.5":
+  version "5.12.5"
+  resolved "https://registry.yarnpkg.com/@redis/bloom/-/bloom-5.12.5.tgz#bfdbcc5a4b184c3fa3eaf7594b78dbf32fac360c"
+  integrity sha512-+bPDFP7n495pPF0F4sNAZBXFJcvZ8oY3IhlDG2wMBbwgHV22sZa5rspQ0NNq4TcxCYETBvzZePMM3Gnqx2605g==
 
-"@redis/client@5.12.4":
-  version "5.12.4"
-  resolved "https://registry.yarnpkg.com/@redis/client/-/client-5.12.4.tgz#409bda683e4cde3525b057627fa859d6abe9fc41"
-  integrity sha512-FggDHx7cDwHmCpDda2rgtDSTjC73fTwL2ldzBsRkGyRFzbv5U1VbIzJNuNjHmBimOAAxzmlNuUsVr6DyUNK05w==
+"@redis/client@5.12.5":
+  version "5.12.5"
+  resolved "https://registry.yarnpkg.com/@redis/client/-/client-5.12.5.tgz#1ca5f6a74285cc82bf1f653faea17941193929e9"
+  integrity sha512-7qaWn1/N8bvc1fnQE2UkiJ1h3FKTr9FX8XNec7xKCa8eCNdl5tQDv3vPBZulFmqeUCkswWLCf7y0We99iCTC8w==
   dependencies:
     cluster-key-slot "1.1.2"
 
-"@redis/json@5.12.4":
-  version "5.12.4"
-  resolved "https://registry.yarnpkg.com/@redis/json/-/json-5.12.4.tgz#c2507d76d69248a680a4d35129b26d04144b278a"
-  integrity sha512-UTaOzJ2vGZUJ8rTcs0vgkKIb6FsczM7b4vKOmkBj0Kp5Bz30/9VybM7vJSgzXs0S1ki7U8aLJYnWP8uHUVfWRQ==
+"@redis/json@5.12.5":
+  version "5.12.5"
+  resolved "https://registry.yarnpkg.com/@redis/json/-/json-5.12.5.tgz#b90b02dd5abfa34e2ad5cc3b4ef1d3215af02441"
+  integrity sha512-H0vmDsubtYun1VdcKIuKgfyzij6dF4X72l9/bllShUJo2VndUFz4ocQ8AVG4tfioqiNzV0Ox1InGVcSXTWmdMA==
 
-"@redis/search@5.12.4":
-  version "5.12.4"
-  resolved "https://registry.yarnpkg.com/@redis/search/-/search-5.12.4.tgz#200140cb54062373e3f14dd5c64e5499a7015875"
-  integrity sha512-cSurnSnCM5+q772/SxHfGSomQNu7Nv+j+IbuXd2RFY9WSfjOxDBAiPw3tVHTmDJVKBZVAZ6oA2IbtOjr1xvSyw==
+"@redis/search@5.12.5":
+  version "5.12.5"
+  resolved "https://registry.yarnpkg.com/@redis/search/-/search-5.12.5.tgz#2eba0610c8586fcf808b4b5bd53911e7da4b561a"
+  integrity sha512-Fi1RnXNNF9RtEJr08M+qCTIU+G3ZJ1XAJL3we4MnDkArBBHjvQ8e94/HUmRjFMxFPKqCozRVNHwe6A7HeXWUqQ==
 
-"@redis/time-series@5.12.4":
-  version "5.12.4"
-  resolved "https://registry.yarnpkg.com/@redis/time-series/-/time-series-5.12.4.tgz#cb23fd4726b44049ca9fddc82b429859dff8b647"
-  integrity sha512-4n1p8Y9GPwNMOrVcmIekqOt18JJIC153qSzSfKGSTYBVmAxn2562Nedu14CCDsI6IfQQfcFYsM3eIT43np4XNA==
+"@redis/time-series@5.12.5":
+  version "5.12.5"
+  resolved "https://registry.yarnpkg.com/@redis/time-series/-/time-series-5.12.5.tgz#9c32fe68b29e1aeb773f0e53fdc882f42ed2e86a"
+  integrity sha512-0XoP5jbzYJ8eIIcCl4oiqQ5aYt8Z+5LZiRy2IP0stDa1vQdixMZ2SRihahBTRdTLU9e77UOkvPaih+7Rn0dtXA==
 
 "@scarf/scarf@=1.4.0":
   version "1.4.0"
@@ -6580,16 +6580,16 @@ rechoir@^0.6.2:
   dependencies:
     resolve "^1.1.6"
 
-redis@^5.12.4:
-  version "5.12.4"
-  resolved "https://registry.yarnpkg.com/redis/-/redis-5.12.4.tgz#cba224b45e38ee43315df411f44eeedf0c391a2e"
-  integrity sha512-2xH6L9GwpB96JOcxFjdmDpPigCZ36AmXrr1iGr/j6Skigb08i7oWZIJ8mAba+BdgzV4vjjNl3gaxZpg6+1XAKg==
+redis@^5.12.5:
+  version "5.12.5"
+  resolved "https://registry.yarnpkg.com/redis/-/redis-5.12.5.tgz#54d826f204dec4f6aeb5cd9ea28314d0a5d473b4"
+  integrity sha512-BtYbIVL3l4ebqvc3yRHAw6tfrO2pUk1E++L3TS+ntSeRfmb5sqDHMXc0oUBV4BMfNuwYn1AKUSIfj7W6Djf2rg==
   dependencies:
-    "@redis/bloom" "5.12.4"
-    "@redis/client" "5.12.4"
-    "@redis/json" "5.12.4"
-    "@redis/search" "5.12.4"
-    "@redis/time-series" "5.12.4"
+    "@redis/bloom" "5.12.5"
+    "@redis/client" "5.12.5"
+    "@redis/json" "5.12.5"
+    "@redis/search" "5.12.5"
+    "@redis/time-series" "5.12.5"
 
 reflect-metadata@^0.2.1:
   version "0.2.2"
