@@ -21,7 +21,7 @@ const os = require('node:os');
 const path = require('node:path');
 const { test } = require('node:test');
 
-const OVERRIDDEN_MINIMATCH_VERSION = '11.0.10';
+const OVERRIDDEN_MINIMATCH_VERSION = '11.0.12';
 
 const normalizePaths = (values) => values.map((value) => value.split(path.sep).join('/')).sort();
 
