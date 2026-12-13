@@ -1,3 +1,10 @@
+## [1.3.93](https://github.com/wppconnect-team/server-cli/compare/v1.3.92...v1.3.93) (2026-12-13)
+
+### Bug Fixes
+
+- **deps:** update scoped minimatch overrides to 11.0.12 ([0c4c546](https://github.com/wppconnect-team/server-cli/commit/0c4c54627918b9e3be4b033b0d181bc2f65da487))
+- **deps:** update the server form-data resolution to 4.0.7 ([52da094](https://github.com/wppconnect-team/server-cli/commit/52da09440438110857e703a9ea7105ddda3e6a19))
+
 ## [1.3.92](https://github.com/wppconnect-team/server-cli/compare/v1.3.91...v1.3.92) (2026-12-10)
 
 ## [1.3.91](https://github.com/wppconnect-team/server-cli/compare/v1.3.90...v1.3.91) (2026-12-08)
