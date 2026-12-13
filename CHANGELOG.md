@@ -1,3 +1,5 @@
+## [1.3.94](https://github.com/wppconnect-team/server-cli/compare/v1.3.93...v1.3.94) (2026-12-13)
+
 ## [1.3.93](https://github.com/wppconnect-team/server-cli/compare/v1.3.92...v1.3.93) (2026-12-13)
 
 ### Bug Fixes
