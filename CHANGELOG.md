@@ -1,3 +1,9 @@
+## [1.3.96](https://github.com/wppconnect-team/server-cli/compare/v1.3.95...v1.3.96) (2026-12-15)
+
+### Bug Fixes
+
+- **deps:** update dependency @wppconnect/server to v2.10.103 ([#953](https://github.com/wppconnect-team/server-cli/issues/953)) ([7e32019](https://github.com/wppconnect-team/server-cli/commit/7e32019d85c30c991c0e6a29882e4bac163e125c))
+
 ## [1.3.95](https://github.com/wppconnect-team/server-cli/compare/v1.3.94...v1.3.95) (2026-12-13)
 
 ## [1.3.94](https://github.com/wppconnect-team/server-cli/compare/v1.3.93...v1.3.94) (2026-12-13)
