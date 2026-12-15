@@ -21,7 +21,8 @@ const os = require('node:os');
 const path = require('node:path');
 const { test } = require('node:test');
 
-const OVERRIDDEN_MINIMATCH_VERSION = '11.0.12';
+const GLOB_MINIMATCH_VERSION = '11.0.12';
+const OVERRIDDEN_MINIMATCH_VERSION = '11.0.13';
 
 const normalizePaths = (values) => values.map((value) => value.split(path.sep).join('/')).sort();
 
@@ -47,7 +48,7 @@ function assertPatternBudget(modulePath) {
 test('rimraf ESM executable loads brace expansion and removes its target', () => {
   const owner = createRequire(require.resolve('rimraf'));
   const globOwner = createRequire(owner.resolve('glob'));
-  assert.equal(globOwner('minimatch/package.json').version, OVERRIDDEN_MINIMATCH_VERSION);
+  assert.equal(globOwner('minimatch/package.json').version, GLOB_MINIMATCH_VERSION);
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'wppcli-rimraf-'));
   try {
     const target = path.join(directory, 'output');
@@ -66,7 +67,7 @@ test('rimraf ESM executable loads brace expansion and removes its target', () =>
 test('archiver glob expands braces and exclusions through its own minimatch', () => {
   const owner = createRequire(require.resolve('archiver-utils'));
   const globOwner = createRequire(owner.resolve('glob'));
-  assert.equal(globOwner('minimatch/package.json').version, OVERRIDDEN_MINIMATCH_VERSION);
+  assert.equal(globOwner('minimatch/package.json').version, GLOB_MINIMATCH_VERSION);
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'wppcli-glob-'));
   try {
     for (const name of ['first.txt', 'second.txt', 'ignored.txt']) {
