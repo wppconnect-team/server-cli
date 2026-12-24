@@ -1,3 +1,9 @@
+## [1.3.103](https://github.com/wppconnect-team/server-cli/compare/v1.3.102...v1.3.103) (2026-12-24)
+
+### Bug Fixes
+
+- **deps:** bump es-toolkit from 1.49.0 to 1.54.0 ([#961](https://github.com/wppconnect-team/server-cli/issues/961)) ([ed07881](https://github.com/wppconnect-team/server-cli/commit/ed07881a9fc3e8f115b2fc8e256ba75abbbe1d9f))
+
 ## [1.3.102](https://github.com/wppconnect-team/server-cli/compare/v1.3.101...v1.3.102) (2026-12-22)
 
 ## [1.3.101](https://github.com/wppconnect-team/server-cli/compare/v1.3.100...v1.3.101) (2026-12-20)
