@@ -2785,10 +2785,10 @@ baseline-browser-mapping@2.11.46, baseline-browser-mapping@^2.11.45:
   resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.46.tgz#71f6ce7c9f367ce5c729c4eac29ed6291593a61f"
   integrity sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==
 
-basic-ftp@6.2.6, basic-ftp@^5.0.2:
-  version "6.2.6"
-  resolved "https://registry.yarnpkg.com/basic-ftp/-/basic-ftp-6.2.6.tgz#84905c94db0e10415c9ba4ce61b30bc38875905a"
-  integrity sha512-0EjZCaodOz6yiokv2JA1VyKGNdGxULZ+GGlPgG9tm4d+T/bHtX1hUch8CumDneBfpIbiSdn7TaCGwpM+gwsOlw==
+basic-ftp@6.2.8, basic-ftp@^5.0.2:
+  version "6.2.8"
+  resolved "https://registry.yarnpkg.com/basic-ftp/-/basic-ftp-6.2.8.tgz#2229b6ac6c98f37a7b19fb48cf5fab187e975617"
+  integrity sha512-LSrBgbjPkOP/C3UxYDFajpp9SI3A2TdXIl7LpUDDvHXwo6BCXLWBYQijkOKKLDdBFZxGSsxf+x+lD05/9MrL+w==
 
 bcrypt@^6.0.0:
   version "6.0.0"
