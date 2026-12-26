@@ -81,7 +81,7 @@
     "@octokit/plugin-paginate-rest": "11.6.0",
     "@commitlint/**/ajv": "8.18.0",
     "commitizen/**/ajv": "8.18.0",
-    "eslint/**/ajv": "6.15.0",
+    "eslint/**/ajv": "6.15.1",
     "basic-ftp": "6.2.6",
     "fast-xml-parser": "5.12.1",
     "flatted": "3.6.1",
