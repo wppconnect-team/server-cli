@@ -22,7 +22,9 @@ const path = require('node:path');
 const { test } = require('node:test');
 
 const GLOB_MINIMATCH_VERSION = '11.0.12';
-const OVERRIDDEN_MINIMATCH_VERSION = '11.0.23';
+const { resolutions } = require('../package.json');
+const NODEMON_MINIMATCH_VERSION = resolutions['nodemon/**/minimatch'];
+const READDIR_GLOB_MINIMATCH_VERSION = resolutions['**/readdir-glob/**/minimatch'];
 
 const normalizePaths = (values) => values.map((value) => value.split(path.sep).join('/')).sort();
 
@@ -106,7 +108,7 @@ test('legacy glob retains its callable minimatch and brace expansion APIs', () =
 
 test('nodemon retains its named minimatch API for watched file patterns', () => {
   const owner = createRequire(require.resolve('nodemon'));
-  assert.equal(owner('minimatch/package.json').version, OVERRIDDEN_MINIMATCH_VERSION);
+  assert.equal(owner('minimatch/package.json').version, NODEMON_MINIMATCH_VERSION);
   const { minimatch } = owner('minimatch');
   assert.equal(minimatch('src/index.js', 'src/{index,config}.js'), true);
   assert.equal(minimatch('src/ignored.js', 'src/{index,config}.js'), false);
@@ -122,7 +124,7 @@ test('actual Archiver ZIP traversal keeps brace, dotfile and exclusion semantics
       fs.writeFileSync(path.join(directory, 'nested', name), 'fixture');
     const archiveOwner = createRequire(require.resolve('archiver'));
     const traversalOwner = createRequire(archiveOwner.resolve('readdir-glob'));
-    assert.equal(traversalOwner('minimatch/package.json').version, OVERRIDDEN_MINIMATCH_VERSION);
+    assert.equal(traversalOwner('minimatch/package.json').version, READDIR_GLOB_MINIMATCH_VERSION);
     const zip = archiver('zip');
     const chunks = [];
     const ended = new Promise((resolve, reject) => {
@@ -150,7 +152,7 @@ test('actual Archiver ZIP traversal keeps brace, dotfile and exclusion semantics
 test('the actual Archiver traversal engine rejects excessive first-phase work', () => {
   const archiveOwner = createRequire(require.resolve('archiver'));
   const owner = createRequire(archiveOwner.resolve('readdir-glob'));
-  assert.equal(owner('minimatch/package.json').version, OVERRIDDEN_MINIMATCH_VERSION);
+  assert.equal(owner('minimatch/package.json').version, READDIR_GLOB_MINIMATCH_VERSION);
   const modulePath = owner.resolve('minimatch');
   assertPatternBudget(modulePath);
 });
